@@ -1,6 +1,6 @@
 # Task Tracker CLI
 
-A simple CLI application to manage tasks (to-do list) built using Node.js.
+A simple CLI application to manage tasks using Node.js.
 
 ## 🚀 Project URL
 
@@ -11,15 +11,9 @@ https://roadmap.sh/projects/task-tracker
 - Add task
 - Update task
 - Delete task
-- Mark task (todo, in-progress, done)
-- List all tasks
-- Filter tasks by status
-
-## 🛠️ Tech Stack
-
-- Node.js
-- File System (fs)
-- JSON
+- Mark task status
+- List tasks
+- Filter by status
 
 ## ▶️ Usage
 
